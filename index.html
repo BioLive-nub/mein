@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VcmLove — персональная страница Yakuza: факты, навыки, ссылки и информация о создании сайта.">
+  <title>VcmLove — Bio</title>
+  <link rel="icon" type="image/jpeg" href="favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="#home">VcmLove<span>.</span></a>
+    <nav>
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#facts">Факты</a>
+      <a href="#site">О сайте</a>
+      <a href="#brothers">Братики</a>
+      <a href="#links">Ссылки</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="accent-btn" id="accentBtn" type="button" aria-label="Сменить цвет сайта" title="Сменить цвет сайта">◈</button>
+      <button class="theme-btn" id="themeBtn" aria-label="Переключить тему">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">PERSONAL BIO / 2026</p>
+        <h1>Привет, я <span>Yakuza</span></h1>
+        <p class="subtitle">Начинающий разработчик и человек, который любит разбираться в новом.</p>
+
+        <div class="tags">
+          <span>🐍 Python</span>
+          <span>C++</span>
+          <span># C#</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="cta" href="#about">Узнать обо мне <span>↓</span></a>
+          <button class="outline-btn" id="copyNickBtn" type="button">Скопировать ник <span>⧉</span></button>
+          <a class="outline-btn" href="#site">Как сделан сайт <span>↘</span></a>
+          <button class="outline-btn" id="randomFactBtn" type="button">Случайный факт <span>✦</span></button>
+          <button class="outline-btn" id="copyLinkBtn" type="button">Скопировать ссылку <span>⧉</span></button>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <div class="portrait-frame">
+          <img src="avatar.jpg" alt="Аватар Yakuza">
+          <div class="corner c1"></div>
+          <div class="corner c2"></div>
+          <div class="corner c3"></div>
+          <div class="corner c4"></div>
+        </div>
+        <p class="quote">«Мир весь в загадках.»</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-label">ABOUT</div>
+      <div class="about-grid">
+        <div>
+          <h2>Немного<br><span>обо мне.</span></h2>
+        </div>
+        <div class="about-text">
+          <p>Меня можно найти под ником <strong>Yakuza</strong>. Я изучаю программирование и люблю создавать новые проекты.</p>
+          <p>Сейчас мой интерес — Python, C++ и C#. Люблю пробовать новое, прокачивать навыки и превращать идеи в работающие вещи.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section site-section" id="site">
+      <div class="section-label">ABOUT THIS WEBSITE</div>
+      <div class="site-heading">
+        <div>
+          <h2>Как сделан<br><span>этот сайт.</span></h2>
+        </div>
+        <p>Небольшой разбор того, из чего состоит страница, как она работает и чем её можно редактировать.</p>
+      </div>
+
+      <div class="tech-grid">
+        <article class="tech-card">
+          <div class="tech-top"><span class="tech-mark">5</span><span class="tech-type">РАЗМЕТКА</span></div>
+          <h3>HTML</h3>
+          <p>Создаёт основу сайта: заголовки, секции, карточки, кнопки, изображения и ссылки.</p>
+          <details>
+            <summary>Подробнее о HTML</summary>
+            <p>В проекте HTML задаёт структуру страницы и связывает её части якорями. Например, меню ведёт к разделам «Обо мне», «Навыки» и «Братики».</p>
+          </details>
+        </article>
+        <article class="tech-card">
+          <div class="tech-top"><span class="tech-mark">✦</span><span class="tech-type">ОФОРМЛЕНИЕ</span></div>
+          <h3>CSS</h3>
+          <p>Отвечает за внешний вид: цвета, шрифты, сетки, адаптацию под телефон и анимации.</p>
+          <details>
+            <summary>Подробнее о CSS</summary>
+            <p>Стили задают тёмную тему с фиолетовыми и синими акцентами, оформление карточек, эффекты при наведении и мобильную раскладку.</p>
+          </details>
+        </article>
+        <article class="tech-card">
+          <div class="tech-top"><span class="tech-mark">JS</span><span class="tech-type">ЛОГИКА</span></div>
+          <h3>JavaScript</h3>
+          <p>Добавляет действия: переключение темы, интерактивные элементы и работу мини-чата.</p>
+          <details>
+            <summary>Подробнее о JavaScript</summary>
+            <p>Скрипт переключает тему, запоминает выбор в браузере, показывает год в подвале и запускает анимацию появления блоков при прокрутке.</p>
+          </details>
+        </article>
+      </div>
+
+      <div class="site-info-grid">
+        <article class="info-panel">
+          <span class="panel-kicker">ИНСТРУМЕНТЫ</span>
+          <h3>Что нужно для работы?</h3>
+          <ul class="tool-list">
+            <li><b>Браузер</b><span>Чтобы открыть и проверить сайт.</span></li>
+            <li><b>Редактор кода</b><span>Например, Visual Studio Code — удобный вариант для изменения HTML, CSS и JS.</span></li>
+            <li><b>Файлы проекта</b><span>index.html, style.css, script.js и изображения.</span></li>
+          </ul>
+          <p class="note">Какой именно редактор использовал автор, по этим файлам определить нельзя. Visual Studio Code указан как подходящий вариант, а не как подтверждённый факт.</p>
+        </article>
+        <article class="info-panel">
+          <span class="panel-kicker">ВОЗМОЖНОСТИ</span>
+          <h3>Что уже работает?</h3>
+          <div class="feature-pills">
+            <span>Переключение темы</span>
+            <span>Адаптация под телефон</span>
+            <span>Плавная прокрутка</span>
+            <span>Анимация секций</span>
+            <span>Раскрывающиеся блоки</span>
+            <span>Чат для сообщений</span>
+          </div>
+          <a class="text-link" href="#faq">Посмотреть ответы на вопросы <span>→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-label">SKILLS</div>
+      <h2>Что я <span>изучаю</span></h2>
+      <div class="section-tools">
+        <p>Нажимай на карточки, чтобы узнать чуть больше.</p>
+        <button class="mini-action" id="skillsExpandBtn" type="button">Раскрыть всё ＋</button>
+      </div>
+      <div class="cards">
+        <article class="card">
+          
+          <div class="icon">🐍</div>
+          <h3>Python</h3>
+          <p>Изучаю основы языка и постепенно двигаюсь к более сложным проектам.</p>
+          <details class="skill-more"><summary>Подробнее</summary><p>Python часто используют для автоматизации, небольших программ, веб-разработки и работы с данными.</p></details>
+        </article>
+        <article class="card">
+          
+          <div class="icon">C++</div>
+          <h3>C++</h3>
+          <p>Разбираюсь в синтаксисе, логике программ и фундаменте разработки.</p>
+          <details class="skill-more"><summary>Подробнее</summary><p>C++ помогает понять управление памятью, типы данных, алгоритмы и то, как устроены программы на низком уровне.</p></details>
+        </article>
+        <article class="card">
+          
+          <div class="icon">C#</div>
+          <h3>C#</h3>
+          <p>Изучаю язык и его возможности для создания приложений и игр.</p>
+          <details class="skill-more"><summary>Подробнее</summary><p>C# используют для приложений, инструментов и разработки игр, в том числе на движке Unity.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="section facts" id="facts">
+      <div class="section-label">FACTS / JUST FOR FUN</div>
+      <div class="facts-grid">
+        <div>
+          <h2>Мои<br><span>факты.</span></h2>
+          <p class="facts-intro">Немного громких титулов и самоиронии. Нажми на любой пункт — внутри будет описание.</p>
+          <div class="facts-actions"><button class="mini-action" id="factsExpandBtn" type="button">Раскрыть всё ＋</button><button class="mini-action subtle-action" id="factsCloseBtn" type="button">Свернуть всё −</button></div>
+        </div>
+        <div class="fact-list">
+          <details class="fact-item">
+            <summary><span>Плейбой</span><b>+</b></summary>
+            <p>Звучит солидно. На деле — просто уверенный вайб и хорошее настроение.</p>
+          </details>
+          <details class="fact-item">
+            <summary><span>Филантроп</span><b>+</b></summary>
+            <p>Громкое звание с долей юмора. Но доброта, поддержка и взаимовыручка — вещи, которые всегда в цене.</p>
+          </details>
+          <details class="fact-item">
+            <summary><span>Гений</span><b>+</b></summary>
+            <p>Особенно в те моменты, когда код наконец запускается без единой ошибки.</p>
+          </details>
+          <details class="fact-item">
+            <summary><span>Миллиардер</span><b>+</b></summary>
+            <p>Пока что только по количеству идей. Остальное — дело будущего.</p>
+          </details>
+          <details class="fact-item">
+            <summary><span>Любитель загадок</span><b>+</b></summary>
+            <p>«Мир весь в загадках» — не просто фраза, а настроение этой страницы.</p>
+          </details>
+          <details class="fact-item">
+            <summary><span>Будущий разработчик</span><b>+</b></summary>
+            <p>Изучаю Python, C++ и C#, пробую новое и постепенно собираю собственные проекты.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section brothers" id="brothers">
+      <div class="section-label">MY BROTHERS</div>
+      <div class="brothers-heading">
+        <div>
+          <h2>Мои<br><span>братики.</span></h2>
+        </div>
+        <p>Люди, с которыми связаны общие моменты, разговоры и свои истории.</p>
+      </div>
+      <div class="brothers-tools">
+        <label class="brothers-search"><span>⌕</span><input id="brotherSearch" type="search" placeholder="Найти братика..." autocomplete="off"></label>
+        <span class="brothers-count" id="brothersCount">19 человек</span>
+      </div>
+      <p class="brothers-hint">Нажми на звёздочку, чтобы добавить человека в избранное.</p>
+      <div class="brothers-grid" id="brothersGrid">
+        <article class="brother-card"><b>Depxii</b></article>
+        <article class="brother-card"><b>Hopchik</b></article>
+        <article class="brother-card"><b>ShizikBlack</b></article>
+        <article class="brother-card"><b>White</b></article>
+        <article class="brother-card"><b>Артем</b></article>
+        <article class="brother-card"><b>Artem M</b></article>
+        <article class="brother-card"><b>Sheldy</b></article>
+        <article class="brother-card brother-card-avatar"><div class="brother-info"><b>Руслан</b></div><img src="ruslan-avatar.jpg" alt="Аватар Руслана"></article>
+        <article class="brother-card"><b>Zazon</b></article>
+        <article class="brother-card"><b>Козлик</b></article>
+        <article class="brother-card"><b>Alan</b></article>
+        <article class="brother-card"><b>WpSt</b></article>
+        <article class="brother-card"><b>Рыжий</b></article>
+        <article class="brother-card"><b>Burys</b></article>
+        <article class="brother-card"><b>SigmaPrime</b></article>
+        <article class="brother-card"><b>Auvreti</b></article>
+        <article class="brother-card"><b>Wedro</b></article>
+              <article class="brother-card"><b>Ded</b></article>
+        <article class="brother-card"><b>Yuta</b></article>
+</div>
+    </section>
+
+    <section class="section links" id="links">
+      <div class="section-label">LINKS</div>
+      <h2>Найди меня <span>здесь.</span></h2>
+      <div class="link-grid">
+        <a href="https://open.spotify.com/user/31khplxq2bra2sun347w6ikhz66u?si=mdWCUJqAR9mX8ZrW8ADipQ&utm_source=copy-link&sci=spotify%3Acard-config%3A2PCqV3VzM9DlzTLHaCpkTy" target="_blank" rel="noopener">
+          <span>Spotify</span><small>Музыка</small><b>↗</b>
+        </a>
+        <a href="https://www.roblox.com/users/2056232035/profile" target="_blank" rel="noopener">
+          <span>Roblox</span><small>Профиль</small><b>↗</b>
+        </a>
+        <a href="https://steamcommunity.com/profiles/76561199482329169/" target="_blank" rel="noopener">
+          <span>Steam</span><small>Профиль</small><b>↗</b>
+        </a>
+        <a href="https://discord.gg/K5NN64CmwF" target="_blank" rel="noopener">
+          <span>Dinastiya</span><small>самый приятный сервер для проведения времени</small><b>↗</b>
+        </a>
+      </div>
+    </section>
+    <section class="section faq-section" id="faq">
+      <div class="section-label">FAQ</div>
+      <h2>Частые <span>вопросы.</span></h2>
+      <div class="faq-list">
+        <details>
+          <summary>На каких языках написан сайт?<b>+</b></summary>
+          <p>Структура сделана на HTML, оформление — на CSS, а интерактивность — на JavaScript.</p>
+        </details>
+        <details>
+          <summary>В какой программе его открывать и редактировать?<b>+</b></summary>
+          <p>Открыть сайт можно в любом современном браузере. Для редактирования кода подойдёт Visual Studio Code или другой редактор. По исходникам нельзя узнать, какой редактор использовался изначально.</p>
+        </details>
+        <details>
+          <summary>Как работает чат?<b>+</b></summary>
+          <p>Это простая переписка без помощника и автоматических ответов. Пока сообщения сохраняются только в этом браузере. Чтобы посетители сайта могли переписываться друг с другом с разных устройств, нужно подключить сервер или облачную базу данных.</p>
+        </details>
+        <details>
+          <summary>Сайт работает на телефоне?<b>+</b></summary>
+          <p>Да. В стилях есть адаптивные настройки для небольших экранов, поэтому блоки перестраиваются под мобильное устройство.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>Yakuza<span>.</span></div>
+    <p>Мир весь в загадках.</p>
+    <a class="footer-top" href="#home">Наверх ↑</a>
+    <small>© <span id="year"></span> Yuta · ООО "Vcm Team" Love</small>
+  </footer>
+
+  <div class="chat-widget">
+    <section class="chat-panel" id="chatPanel" aria-label="Чат сайта" aria-hidden="true">
+      <div class="chat-head">
+        <div>
+          <strong>Чат</strong>
+          <small>Обычная переписка · без помощника</small>
+        </div>
+        <div class="chat-head-actions"><button class="chat-clear" id="chatClear" type="button" title="Очистить историю" aria-label="Очистить историю">⌫</button><button class="chat-close" id="chatClose" type="button" aria-label="Закрыть чат">×</button></div>
+      </div>
+      <div class="chat-profile">
+        <label for="chatName">Твой ник</label>
+        <input id="chatName" type="text" maxlength="24" value="Гость" autocomplete="nickname" aria-label="Твой ник">
+      </div>
+      <div class="chat-messages" id="chatMessages" aria-live="polite">
+        <div class="chat-empty" id="chatEmpty">Пока сообщений нет. Напиши первым!</div>
+      </div>
+      <form class="chat-form" id="chatForm">
+        <input id="chatInput" type="text" placeholder="Напиши сообщение..." maxlength="500" autocomplete="off" aria-label="Сообщение" required>
+        <button type="submit" aria-label="Отправить сообщение">➤</button>
+      </form>
+      <p class="chat-disclaimer">Пока сообщения сохраняются только в этом браузере. Для общей переписки между посетителями нужен сервер.</p>
+    </section>
+    <button class="chat-launcher" id="chatLauncher" type="button" aria-expanded="false" aria-controls="chatPanel">
+      <span class="chat-launcher-icon">✉</span><span>Чат</span>
+    </button>
+  </div>
+
+  <div class="site-toast" id="siteToast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
